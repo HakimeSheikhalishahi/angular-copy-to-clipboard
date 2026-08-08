@@ -1,6 +1,6 @@
 {
   "name": "angular-copy-to-clipboard",
-  "version": "0.0.11",
+  "version": "0.0.19",
   "peerDependencies": {
     "@angular/common": "^13.1.0",
     "@angular/core": "^13.1.0"

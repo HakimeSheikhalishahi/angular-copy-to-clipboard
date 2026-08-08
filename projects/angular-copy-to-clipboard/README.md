@@ -49,8 +49,8 @@ export class AppModule {}
 
 ```html
 <angular-copy-to-clipboard
-  [height]="2"
-  [width]="2"
+  [height]="1.5"
+  [width]="1.5"
   [color]="'#3456cc'"
   [targetId]="'copy-me'"
   (error)="error()"
@@ -76,7 +76,7 @@ export class AppModule {}
 - ## As Content projection
 
 ```html
-<angular-copy-to-clipboard [targetId]="'copy-me'" (copyError)="error()">
+<angular-copy-to-clipboard [targetId]="'copy-me'" (error)="error()" (success)="success()">
   My component or html element
 </angular-copy-to-clipboard>
 ```
